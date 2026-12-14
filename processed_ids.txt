@@ -96263,3 +96263,5 @@ tag:google.com,2005:reader/item/0000000bfc6dff6e
 tag:google.com,2005:reader/item/0000000bfc6dff6f
 tag:google.com,2005:reader/item/0000000bfc6eb8fe
 tag:google.com,2005:reader/item/0000000bfc6d963d
+tag:google.com,2005:reader/item/0000000bfc71bee3
+tag:google.com,2005:reader/item/0000000bfc70c223
