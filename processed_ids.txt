@@ -99869,3 +99869,5 @@ tag:google.com,2005:reader/item/0000000bff8e5371
 tag:google.com,2005:reader/item/0000000bff8e5375
 tag:google.com,2005:reader/item/0000000bff8e537a
 tag:google.com,2005:reader/item/0000000bff8f1a5b
+tag:google.com,2005:reader/item/0000000bff912ff5
+tag:google.com,2005:reader/item/0000000bff9083fb
