@@ -100600,3 +100600,6 @@ tag:google.com,2005:reader/item/0000000bfff56cd9
 tag:google.com,2005:reader/item/0000000bfff56cda
 tag:google.com,2005:reader/item/0000000bfff4dd66
 tag:google.com,2005:reader/item/0000000bfff4a90b
+tag:google.com,2005:reader/item/0000000bfff79493
+tag:google.com,2005:reader/item/0000000bfff8affd
+tag:google.com,2005:reader/item/0000000bfff8affe
